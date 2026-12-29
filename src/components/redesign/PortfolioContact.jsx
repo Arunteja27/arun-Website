@@ -1,7 +1,7 @@
 import './portfolio-profile.css';
 
 const contactLinks = [
-  { title: 'Email', label: 'aruntejavk@gmail.com', href: 'mailto:aruntejavk@gmail.com' },
+  { title: 'Email', label: 'hello@arunteja.com', href: 'mailto:hello@arunteja.com' },
   { title: 'LinkedIn', label: 'arunkuchibhatla', href: 'https://www.linkedin.com/in/arunkuchibhatla/' },
   { title: 'GitHub', label: 'Arunteja27', href: 'https://github.com/Arunteja27' },
 ];
