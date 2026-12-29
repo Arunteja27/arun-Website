@@ -6,7 +6,7 @@ For local review:
 
     npm run dev
 
-Open the /arun-Website/ URL shown by Vite. To check the production build locally:
+Open the local URL shown by Vite. To check the production build locally:
 
     npm run build
     npm run preview
@@ -24,5 +24,7 @@ On macOS and Linux:
     npm run deploy
 
 The deployment command builds index.html and publishes dist to the gh-pages branch.
-After the Pages deployment completes, arunteja27.github.io redirects to the portfolio
-at https://arunteja27.github.io/arun-Website/.
+Keep public/CNAME in the project so every build includes dist/CNAME with arunteja.com.
+Check https://arunteja.com/ after publishing. Test https://www.arunteja.com/,
+https://arunteja27.github.io/ and https://arunteja27.github.io/arun-Website/
+to confirm that each redirects to the same portfolio.
